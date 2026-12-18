@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shareefsakk2-shellleap-d9dec910",
+  "source": {
+    "issue": 10667,
+    "projectUrl": "https://github.com/shareefsakk2/shellleap"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "other stdio MCP clients"
+  ],
+  "license": "GPL-3.0-or-later"
+}
